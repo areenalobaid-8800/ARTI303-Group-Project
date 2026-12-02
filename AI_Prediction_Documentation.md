@@ -90,7 +90,8 @@ The prediction module was tested using Pytest.
 Run the automated tests with:
 
 ```bash
-python -m pytest test_ai_prediction.py -v
+python -m pytest tests/test_ai_prediction.py
+
 ```
 
 **Testing Results:**
@@ -105,4 +106,4 @@ All seven tests passed successfully, covering input validation, model loading, p
 
 The AI Prediction module successfully loads the saved machine learning models, validates new student data, applies the saved preprocessing pipeline, predicts exam scores, and detects unusual input patterns.
 
-The module is ready to be integrated into the Student Performance Prediction (SPP) application, subject to final integration testing.
+The AI Prediction module is integrated into the Student Performance Prediction (SPP) Streamlit application, allowing users to enter student information and receive predicted exam scores, anomaly detection results, and anomaly scores through an interactive interface.

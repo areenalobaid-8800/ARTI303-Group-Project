@@ -89,7 +89,7 @@ The project implementation has been updated to use Gradient Boosting Regressor a
 
 The regression training and evaluation modules have been updated accordingly, and their unit tests have passed successfully.
 
-The saved regression model must be retrained using the final implementation to ensure that the application uses the selected Gradient Boosting model.
+The saved regression model uses the final Gradient Boosting Regressor implementation. Its evaluation results are consistent with the selected model, and it is integrated into the Streamlit application to generate exam score predictions.
 
 ## 4. Anomaly Detection Model Comparison
 
